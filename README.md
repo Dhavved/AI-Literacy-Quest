@@ -1,2 +1,2 @@
 # AI Literacy Quest
- This is a game that assesses the player's AI knowledge and suggests a learning path for them based on their performance
+ This is a vibe-coded game that assesses the player's AI knowledge and suggests a learning path based on their performance.
